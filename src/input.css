@@ -1,0 +1,271 @@
+@import "tailwindcss";
+
+*{
+    scroll-behavior: smooth;
+}
+
+
+
+:root{
+    --color-primary:#37055d;
+    --color-second:#8c19a3;
+    --color-three:#7b466a;
+    --color-four:#8c4982;
+    --color-five:#d391b0;
+    --color-sixe:#ba6e8f;
+    --color-seven:#ddc9ed;
+    --color-eight:#f6e2eb;
+    
+}
+
+@theme{
+    --color-primary:#0c0420;
+    --color-second:#5d3c64;
+    --color-three:#7b466a;
+    --color-four:#9f6496;
+    --color-five:#d391b0;
+    --color-sixe:#ba6e8f;
+    --color-seven:#f5d5e0;
+    --color-eight:#ecbbd2;
+    
+}
+body.dark-theme {
+    background-color: #03001C;
+}
+
+body.dark-theme h1{
+    color: var(--color-four);
+}
+body.dark-theme header{
+    background-color:#03001C;
+    box-shadow: 0 2px 15px rgba(255,255,255,0.25);
+   
+    
+}
+body.dark-theme span{
+    color: var(--color-four);
+}
+body.dark-theme .card-dark{
+    background-color: #03001C;
+    box-shadow: 0 4px 10px rgba(255,255,255,0.25);
+    
+}
+body.dark-theme p{
+    color: var(--color-eight);
+}
+body.dark-theme h2{
+    color:var(--color-four);
+}
+body.dark-theme h3{
+    color: var(--color-four);
+}
+body.dark-theme footer{
+    background-color:#03001C;
+    box-shadow: 0 -4px 10px rgba(255,255,255,0.25);
+    ul{
+        li{
+            &:hover{
+                color: #7b466a;
+            }
+        }
+    }
+
+    div{
+        a{
+            &:hover{
+                color: #7b466a;
+            }
+        }
+    }
+}
+body.dark-theme .form-dark{
+    
+    background-color: #03001C;
+    color: var(--color-eight);
+    box-shadow: 0 -2px 10px rgba(255,255,255,0.25);
+
+    label{
+        color: var(--color-eight);
+    }
+    
+}
+ .logo{
+    color: var(--color-primary);
+}
+body.dark-theme .logo{
+    color:var(--color-eight);
+}
+body.dark-theme .btn-dark:hover{
+    background-color: var(--color-eight);
+    color: #03001C;
+}
+.icon-dark{
+    color: var(--color-eight);
+    &:hover{
+        color: var(--color-primary);
+    }
+}
+body.dark-theme .icon-dark:hover{
+    
+        color: var(--color-four);
+    
+   
+}
+
+body.dark-theme .scroll-dark{
+    background-color: var(--color-eight);
+    color:#03001C
+}
+.group{
+    color: var(--color-primary);
+}
+body.dark-theme .group{
+    color: var(--color-eight);
+}
+html{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+section{
+    height: auto;
+    padding-bottom: 10px;
+    
+}
+
+.center-container{
+    @apply mx-auto container px-4 sm:px-6 md:px-12 lg:px-24 xl:px-40 py-4
+}
+.logo1{
+    animation:logo1 ;
+    animation-duration: 4s;
+}
+@keyframes logo1{
+    0%{
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+    100%{
+        opacity: 1;
+        transform: translate(0);
+        transform: rotate(180deg);
+    }
+}
+
+.logo2{
+    animation:logo2 ;
+    animation-duration: 4s;
+}
+
+@keyframes logo2{
+    0%{
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.btn1{
+    animation: btn1;
+    animation-duration: 2s;
+}
+@keyframes btn1{
+    0%{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.btn2{
+    animation: btn2;
+    animation-duration: 2s;
+}
+@keyframes btn2{
+    0%{
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.btn3{
+    animation: btn3;
+    animation-duration: 2s;
+}
+@keyframes btn3{
+    0%{
+        opacity: 0;
+        transform: scaleX(0);
+    }
+    100%{
+        opacity: 1;
+        transform: scaleX(1);
+    }
+}
+
+.moon{
+    animation:moon ;
+    animation-duration: 4s;
+}
+@keyframes moon{
+    0%{
+        opacity: 0;
+        transform: translateX(100px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateX(0);
+        
+    }
+}
+.shape2{
+    height: 1px;
+    width: 100%;
+    background-color: gray;
+    opacity: .7;
+    margin: 40px 0;}
+
+    .img1{
+        animation: img1;
+        animation-duration: 3s;
+    }
+    @keyframes img1{
+        0%{
+            opacity: 0;
+            transform: translateX(200px);
+        }
+        100%{
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+    .hero-section{
+        animation: hero;
+        animation-duration: 3s;
+    }
+    @keyframes hero{
+        0%{
+            opacity: 0;
+            transform: translateX(-40px);
+        }
+        100%{
+            opacity:1;
+            transform: translateX(0);
+        }
+    }
+    
+    .notActive{
+        display:none;
+    }
+    .border{
+        border-color: 8px;
+        border-color:#ccc ;
+        outline: none;
+       
+    }
+    
